@@ -17,7 +17,13 @@ mc "Hi my [relaction]"
 ## Get Relation Name By Character
 
 (**code-snippets**: `DR_RelationGet`)
+```renpy
+$ relaction = mcI.getRelationNameByCharacter(friend)
+```
 
 ## Set Relation Name By Character
 
 (**code-snippets**: `DR_RelationSetOrAdd`)
+```renpy
+$ mcI.setRelationNameByCharacter(character= friend)
+```
