@@ -4,4 +4,8 @@ Example:
 
 ## Get Relation Name By Character
 
+(**code-snippets**: `DR_RelationGet`)
+
 ## Set Relation Name By Character
+
+(**code-snippets**: `DR_RelationSetOrAdd`)
