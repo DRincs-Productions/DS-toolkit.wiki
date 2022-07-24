@@ -4,3 +4,13 @@ CharacterInfo about a character
         default girlI = CharacterInfo("Eileen", 18, "university student" [or job.university_student if it is a registered job], rel.get('engaged'), mc,
         "she has always been before class. as a child they made fun of her because she had the appliance. ...")
         default boyI = CharacterInfo("Unknown Boy")
+
+## Change Name 
+
+## Change Surname 
+
+## Change Age
+
+## Relationships
+
+## Other Values
