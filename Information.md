@@ -10,19 +10,16 @@ CharacterInfo about a character
 
 
 ## Change Name 
-Rename character name
 
 (**code-snippets**: `DR_CharacterInfo_ChangeName`)
 
 ### renaming_mc
 
 ## Change Surname 
-Rename the character's last name
 
 (**code-snippets**: `DR_CharacterInfo_ChangeSurname`)
 
 ## Change Age
-Age changes
 
 (**code-snippets**: `DR_CharacterInfo_ChangeAge`)
 
