@@ -5,8 +5,8 @@ CharacterInfo about a character
         "she has always been before class. as a child they made fun of her because she had the appliance. ...")
         default boyI = CharacterInfo("Unknown Boy")
 
-(code-snippets: DR_CharacterAdd)
 
+(**code-snippets**: `DR_CharacterAdd`)
 
 
 ## Change Name 
