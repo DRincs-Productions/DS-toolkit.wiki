@@ -27,3 +27,5 @@ $ relaction = mcI.getRelationNameByCharacter(friend)
 ```renpy
 $ mcI.setRelationNameByCharacter(character= friend)
 ```
+
+## relactions dict
