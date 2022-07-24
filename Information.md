@@ -8,6 +8,8 @@ CharacterInfo about a character
 ## Change Name 
 Rename character name
 
+### renaming_mc
+
 ## Change Surname 
 Rename the character's last name
 
