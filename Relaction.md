@@ -4,4 +4,4 @@ Example:
 
 ## Get Relation Name By Character
 
-## Add Relation Name By Character
+## Set Relation Name By Character
