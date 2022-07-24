@@ -1,7 +1,7 @@
 In [Information](Information) there is the possibility of establishing the Name of the relationship he has with another character.
 
-```renpy
 Example:
+```renpy
 "His name is:"
 $ friendI.changeName()
 He is my:"
