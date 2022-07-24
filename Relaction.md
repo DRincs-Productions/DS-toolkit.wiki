@@ -3,3 +3,5 @@ In [Information](Information) there is the possibility of establishing the Name 
 Example:
 
 ## Get Relation Name By Character
+
+## Add Relation Name By Character
