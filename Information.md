@@ -6,10 +6,13 @@ CharacterInfo about a character
         default boyI = CharacterInfo("Unknown Boy")
 
 ## Change Name 
+Rename character name
 
 ## Change Surname 
+Rename the character's last name
 
 ## Change Age
+Age changes
 
 ## Relationships
 
