@@ -29,3 +29,4 @@ $ mcI.setRelationNameByCharacter(character= friend)
 ```
 
 ## relactions dict
+Red more here: [Information](Information)
