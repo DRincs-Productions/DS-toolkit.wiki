@@ -5,25 +5,50 @@ CharacterInfo about a character
         "she has always been before class. as a child they made fun of her because she had the appliance. ...")
         default boyI = CharacterInfo("Unknown Boy")
 
+## Add Character
 
 (**code-snippets**: `DR_CharacterAdd`)
 
+```renpy
+default chI = CharacterInfo(name = "Name", sname = "Surname", age = 18, 
+other_values ={
+    story: __("Story.")
+}, 
+relationships = {
+    mc : relactions["boyfriend"],
+})
+define chl = Character("{b}[chI.name]{/b}", color="#0702ff", who_outlines=[(2,"#000000")], what_prefix="\"", what_suffix="\"", what_outlines=[(2,"#000000")])
+```
 
 ## Change Name 
 
 (**code-snippets**: `DR_CharacterInfo_ChangeName`)
 
+```renpy
+"Player" "My name is:"
+$ mcI.changeName()
+```
+
 ### renaming_mc
+
+```renpy
+call renaming_mc
+```
 
 ## Change Surname 
 
 (**code-snippets**: `DR_CharacterInfo_ChangeSurname`)
 
+```renpy
+"Player" "My surname is:"
+$ mcI.changeSurname()
+```
+
 ## Change Age
 
 (**code-snippets**: `DR_CharacterInfo_ChangeAge`)
 
-## Relationships
-
-
-## Other Values
+```renpy
+mc "I am ... years old"
+$ mcI.changeAge()
+```
