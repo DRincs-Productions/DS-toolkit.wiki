@@ -20,6 +20,11 @@ relationships = {
 define ch = Character("{b}[chI.name]{/b}", color="#0702ff", who_outlines=[(2,"#000000")], what_prefix="\"", what_suffix="\"", what_outlines=[(2,"#000000")])
 ```
 
+### Other Values
+use get, set, remove to modify them
+### relationships
+Red more here: 
+
 ## Change Name 
 
 (**code-snippets**: `DR_CharacterInfo_ChangeName`)
