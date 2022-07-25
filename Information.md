@@ -17,7 +17,7 @@ other_values ={
 relationships = {
     mc : relactions["boyfriend"],
 })
-define chl = Character("{b}[chI.name]{/b}", color="#0702ff", who_outlines=[(2,"#000000")], what_prefix="\"", what_suffix="\"", what_outlines=[(2,"#000000")])
+define ch = Character("{b}[chI.name]{/b}", color="#0702ff", who_outlines=[(2,"#000000")], what_prefix="\"", what_suffix="\"", what_outlines=[(2,"#000000")])
 ```
 
 ## Change Name 
