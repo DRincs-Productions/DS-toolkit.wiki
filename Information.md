@@ -22,8 +22,9 @@ define ch = Character("{b}[chI.name]{/b}", color="#0702ff", who_outlines=[(2,"#0
 
 ### Other Values
 use get, set, remove to modify them
+
 ### relationships
-Red more here: 
+Red more here: [Relaction](Relaction)
 
 ## Change Name 
 
