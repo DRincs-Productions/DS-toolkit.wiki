@@ -7,14 +7,12 @@ The best solution is to [extend](https://www.geeksforgeeks.org/extend-class-meth
 (**code-snippets**: `DR_StatisticChallenge`)
 
 ```renpy
-menu:
-    "Challenge":
-        $ mc_strength = mcStatistic.get("strength")
-        $ fr_strength = frStatistic.get("strength")
-        if isGreaterThan(mc_strength, fr_strength ): # mc_strength > fr_strength
-            "You have won"
-        else:
-            "You lost"
+    $ mc_strength = mcStatistic.get("strength")
+    $ fr_strength = frStatistic.get("strength")
+    if isGreaterThan(mc_strength, fr_strength ): # mc_strength > fr_strength
+        "You have won"
+    else:
+        "You lost"
 ```
 
 (**code-snippets**: `DR_StatisticCompareMenu`)
