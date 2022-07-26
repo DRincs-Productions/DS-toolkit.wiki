@@ -28,9 +28,9 @@ $ mc_strength = mcStatistic.get("strength")
 (**code-snippets**: `DR_StatisticSet`)
 
 ```renpy
-$ mcStat.set("strength", 2)
-$ mcStat.set("strength", -1)
-$ mcStat.set("big", True)
+$ mcStatistic.set("strength", 2)
+$ mcStatistic.set("strength", -1)
+$ mcStatistic.set("big", True)
 ```
 
 ### Improvment
@@ -38,9 +38,9 @@ $ mcStat.set("big", True)
 (**code-snippets**: `DR_StatisticImprovment`)
 
 ```renpy
-$ mcStat.improve("strength") # +1
-$ mcStat.improve("strength", 2)
-$ mcStat.improve("strength", -1)
+$ mcStatistic.improve("strength") # +1
+$ mcStatistic.improve("strength", 2)
+$ mcStatistic.improve("strength", -1)
 ```
 
 ### Compare
