@@ -4,7 +4,7 @@ The best solution is to [extend](https://www.geeksforgeeks.org/extend-class-meth
 
 ### Compare
 
-(**code-snippets**: `DR_RelationGet`)
+(**code-snippets**: `DR_StatisticChallenge`)
 
 ```renpy
 menu:
@@ -17,7 +17,7 @@ menu:
             "You lost"
 ```
 
-(**code-snippets**: `DR_RelationGet`)
+(**code-snippets**: `DR_StatisticCompareMenu`)
 
 ```renpy
 $ mc_strength = mcStatistic.get("strength")
