@@ -61,7 +61,7 @@ else:
 ```renpy
 $ mc_strength = mcStatistic.get("strength")
 menu:
-    "Can ..." if isGreaterThan(mc_strength, f0 ): # mc_strength > 0
+    "Can ..." if isGreaterThan(mc_strength, 0 ): # mc_strength > 0
         # ...
 ```
 
