@@ -1,5 +1,5 @@
 ## The main tools
-- [Characters information management](information)
+- [Characters information management](information) & [Relaction](Relaction)
 - [Characters statistics and ability](Statistic)
 - [Clothes management](Clothes-management)
 - [Timed menu](Timed-menu)
