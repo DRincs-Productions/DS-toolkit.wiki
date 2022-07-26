@@ -2,6 +2,19 @@
 
 The best solution is to [extend](https://www.geeksforgeeks.org/extend-class-method-in-python/) this class to implement some other class ex: [SentimentalStatistic(Statistic)](#Sentimental-Statistic), PhysicsStatistic(Statistic), GroceriesStatistic(Statistic)...
 
+
+```renpy
+default mcStat = Statistic()
+default friendStat = Statistic(
+    values= {
+        "strength"      :   7,
+        "intelligence"  :   7,
+        "agility"       :   7,
+    }
+)
+```
+
+
 ### Get
 
 (**code-snippets**: `DR_StatisticGet`)
@@ -56,3 +69,8 @@ menu:
 
 ## Sentimental Statistic
 [SentimentalStatistic(Statistic)](https://github.com/DRincs-Productions/DS-toolkit/blob/6-statistic-class-improvement/game/tool/characters_statistics_sentimental.rpy#L54): is a grosse example of an extension of Statistic() thought only of games for adults
+
+```renpy
+default girlSentimental = SentimentalStatistic(gender_attracted = "M", virgin = True)
+default friendSentimental = SentimentalStatistic(gender_attracted = "F", virgin = False, against = 20)
+```
