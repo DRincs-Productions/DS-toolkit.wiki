@@ -54,5 +54,5 @@ menu:
 
 
 
-## [Sentimental()](https://github.com/DRincs-Productions/DS-toolkit/blob/6-statistic-class-improvement/game/tool/characters_statistics_sentimental.rpy#L54) Statistic
-SentimentalStatistic: is a grosse example of an extension of Statistic() thought only of games for adults
+## Sentimental Statistic
+[SentimentalStatistic()](https://github.com/DRincs-Productions/DS-toolkit/blob/6-statistic-class-improvement/game/tool/characters_statistics_sentimental.rpy#L54): is a grosse example of an extension of Statistic() thought only of games for adults
