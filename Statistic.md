@@ -10,13 +10,24 @@ The best solution is to [extend](https://www.geeksforgeeks.org/extend-class-meth
 $ mc_strength = mcStatistic.get("strength")
 ```
 
+### Set
+
+(**code-snippets**: `DR_StatisticSet`)
+
+```renpy
+$ mcStat.set("strength", 2)
+$ mcStat.set("strength", -1)
+$ mcStat.set("big", True)
+```
+
 ### Improvment
 
 (**code-snippets**: `DR_StatisticImprovment`)
 
 ```renpy
-$ mcStat.improve("strength")
+$ mcStat.improve("strength") # +1
 $ mcStat.improve("strength", 2)
+$ mcStat.improve("strength", -1)
 ```
 
 ### Compare
