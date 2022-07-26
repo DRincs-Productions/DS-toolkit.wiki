@@ -4,8 +4,8 @@ The best solution is to [extend](https://www.geeksforgeeks.org/extend-class-meth
 
 
 ```renpy
-default mcStat = Statistic()
-default friendStat = Statistic(
+default mcStatistic = Statistic()
+default friendStatistic = Statistic(
     values= {
         "strength"      :   7,
         "intelligence"  :   7,
@@ -72,5 +72,5 @@ menu:
 
 ```renpy
 default girlSentimental = SentimentalStatistic(gender_attracted = "M", virgin = True)
-default friendSentimental = SentimentalStatistic(gender_attracted = "F", virgin = False, against = 20)
+default mcSentimental = SentimentalStatistic(gender_attracted = "F", virgin = False, against = 20)
 ```
