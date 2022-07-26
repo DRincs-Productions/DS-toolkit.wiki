@@ -2,6 +2,14 @@ Statistic: Manages the relationship of possible patners. Using the dictionaries 
 
 The best solution is to [extend](https://www.geeksforgeeks.org/extend-class-method-in-python/) this class to implement some other class ex: PhysicsStatistic(Statistic), GroceriesStatistic(Statistic)...
 
+### Get
+
+(**code-snippets**: `DR_StatisticGet`)
+
+```renpy
+$ mc_strength = mcStatistic.get("strength")
+```
+
 ### Improvment
 
 (**code-snippets**: `DR_StatisticImprovment`)
