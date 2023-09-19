@@ -8,12 +8,14 @@ For add a character info use `CharacterInfo` class. CharacterInfo is a class tha
 
 ```renpy
 default chI = CharacterInfo(name = "Name", sname = "Surname", age = 18, 
-other_values ={
-    story: __("Story.")
-}, 
-relationships = {
-    mc : relactions["boyfriend"],
-})
+    other_values ={
+        story: __("Story.")
+    },
+    # Read more into Relaction
+    relationships = {
+        mc : relactions["boyfriend"],
+    }
+)
 define ch = Character("{b}[chI.name]{/b}", color="#0702ff", who_outlines=[(2,"#000000")], what_prefix="\"", what_suffix="\"", what_outlines=[(2,"#000000")])
 ```
 
