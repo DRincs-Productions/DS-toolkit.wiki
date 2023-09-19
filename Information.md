@@ -37,7 +37,7 @@ $ mcI.changeName()
 ### renaming_mc
 
 ```renpy
-call renaming_mc
+call renaming_mc(mcI)
 ```
 
 ## Change Surname
