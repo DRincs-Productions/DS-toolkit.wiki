@@ -10,6 +10,9 @@ To customise the screen code, it is important to know:
 
 ## Character Info
 
+![image](https://github.com/DRincs-Productions/DS-toolkit/assets/67595890/84e1dc1e-efe4-4892-a06d-857d00441128)
+
+
 I have created a screen that allows you to display information about the character. The screen is called `menu_userinfo_character_info` and is located [here]()
 
 ### How to use
