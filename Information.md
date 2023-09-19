@@ -1,6 +1,8 @@
-CharacterInfo about a character
+# Character Info
 
-## Add Character
+For add a character info use `CharacterInfo` class. CharacterInfo is a class that contains essential information about a character and used for rename, change age, etc.
+
+## Add Character Info
 
 (**code-snippets**: `DR_CharacterAdd`)
 
@@ -16,12 +18,14 @@ define ch = Character("{b}[chI.name]{/b}", color="#0702ff", who_outlines=[(2,"#0
 ```
 
 ### Other Values
+
 use `get`, `set`, `remove` to modify them
 
-### relationships
+### Relationships
+
 Red more here: [Relaction](Relaction)
 
-## Change Name 
+## Change Name
 
 (**code-snippets**: `DR_CharacterInfo_ChangeName`)
 
@@ -36,7 +40,7 @@ $ mcI.changeName()
 call renaming_mc
 ```
 
-## Change Surname 
+## Change Surname
 
 (**code-snippets**: `DR_CharacterInfo_ChangeSurname`)
 
@@ -53,3 +57,7 @@ $ mcI.changeSurname()
 mc "I am ... years old"
 $ mcI.changeAge()
 ```
+
+## Screen
+
+Read more here: [Screen & Translations](Screen-&-Translations#Character-Info)
