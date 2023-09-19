@@ -36,6 +36,8 @@ $ mcI.changeName()
 
 ### renaming_mc
 
+Is a raccomandedfunction that used for rename mc. It's a good run it when game start.
+
 ```renpy
 call renaming_mc(mcI)
 ```
