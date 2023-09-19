@@ -1,4 +1,4 @@
-# Relaction
+# Statistic
 
 [Statistic()](https://github.com/DRincs-Productions/DS-toolkit/blob/6-statistic-class-improvement/game/tool/characters_statistics.rpy): Manages the relationship of possible patners. Using the dictionaries has in memory only the variables to use, I recommend changing the slo values with set(), change(), get()
 
@@ -67,9 +67,14 @@ menu:
         # ...
 ```
 
+## Screen
+
+Read more here: [Screen & Translations](Screen-&-Translations#Character-Statistic)
+
 ## Sentimental Statistic
 
-SentimentalStatistic(Statistic): is a grosse example of an extension of Statistic() thought only of games for adults. You can see the implementation [here](https://github.com/DRincs-Productions/DS-toolkit/blob/6-statistic-class-improvement/game/tool/characters_statistics_sentimental.rpy#L54)
+SentimentalStatistic(Statistic): is a grosse example of an extension of Statistic() thought only of games for adults. You can see the
+all implementation [here](https://github.com/DRincs-Productions/DS-toolkit/blob/6-statistic-class-improvement/game/tool/characters_statistics_sentimental.rpy#L54)
 
 Exemple:
 

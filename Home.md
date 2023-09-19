@@ -4,9 +4,8 @@
 
 * [Characters information management](Information) & [Relaction](Relaction)
 * [Characters statistics and ability](Statistic)
-* [Clothes management](Clothes-management)
-* [Timed menu](Timed-menu)
-* Basic artistic elements
+* [Clothes management](Clothes-management) (to move)
+* [Timed menu](Timed-menu) (to move)
 * [Screen & Translations](Screen-&-Translations)
 
 ## Install & Migrations
