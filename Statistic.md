@@ -84,10 +84,9 @@ default mcSentimental = SentimentalStatistic(gender_attracted = "F", virgin = Fa
 ```
 
 ```python
-from typing import Union
+# ...
 
 from pythonpackages.ds.character_statistics import Statistic
-from pythonpackages.renpy_custom_notify import NotifyEx, notify
 
 class SentimentalStatistic(Statistic):
     """Wiki: https://github.com/DRincs-Productions/DS-toolkit/wiki/Statistic#sentimental-statistic """
