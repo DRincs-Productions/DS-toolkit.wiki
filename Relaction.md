@@ -1,6 +1,6 @@
 # Relaction
 
-In [Information](Information) there is the possibility of establishing the Name of the relationship he has with another character.
+In [Information](Information) there is the possibility of creating relationships between characters.
 
 Example:
 
@@ -45,7 +45,9 @@ define relactions = {
 (**code-snippets**: `DR_RelationGet`)
 
 ```renpy
-relaction = mcI.getRelationNameByCharacter(friend)
+python:
+    relaction = mcI.getRelationNameByCharacter(character = mario, relaction_types = relactions)
+mario "Hi my [relaction]"
 ```
 
 ## Set Relation Name By Character
@@ -53,5 +55,6 @@ relaction = mcI.getRelationNameByCharacter(friend)
 (**code-snippets**: `DR_RelationSetOrAdd`)
 
 ```renpy
-mcI.setRelationNameByCharacter(character= friend)
+python:
+    mcI.setRelationNameByCharacter(character = mario, relation_key = "friend", relaction_types = relactions)
 ```
