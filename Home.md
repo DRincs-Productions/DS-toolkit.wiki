@@ -1,8 +1,8 @@
 ## Implementation steps
 
-0. Essential is Read the [Character Disct](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct)
+Important: Read all [Renpy Utility Lib Wiki](https://github.com/DRincs-Productions/renpy-utility-lib/wiki) before start. This is a dependency of NQTR Toolkit.
 
-* [Characters information management](Information) & [Relaction](Relaction)
+* To create characters: [Characters information management](Information) & [Relaction](Relaction)
 * [Characters statistics and ability](Statistic)
 * [Clothes management](Clothes-management) (to move)
 * [Timed menu](Timed-menu) (to move)
