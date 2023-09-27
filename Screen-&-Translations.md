@@ -49,4 +49,4 @@ define ds_translations = {
 
 ### NQTR implementation
 
-...
+For open ths DS screen into NQTR: Read [Character Info button](https://github.com/DRincs-Productions/NQTR-System/wiki/Screens#character-info-button)

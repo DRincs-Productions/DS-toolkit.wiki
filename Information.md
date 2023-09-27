@@ -70,6 +70,8 @@ Red more here: [Relaction](Relaction)
 
 ## Get Set Remove functions
 
+`CharacterInfo()` use the dictionary to store the values of the variables.
+
 Olther methods for modify character info are `get`, `set` and `remove`.
 
 exemple:

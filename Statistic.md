@@ -1,15 +1,14 @@
 # Statistic
 
-[Statistic()](https://github.com/DRincs-Productions/DS-toolkit/blob/6-statistic-class-improvement/game/tool/characters_statistics.rpy): Manages the relationship of possible patners. Using the dictionaries has in memory only the variables to use, I recommend changing the slo values with set(), change(), get()
-
-The best solution is to [extend](https://www.geeksforgeeks.org/extend-class-method-in-python/) this class to implement some other class ex: [SentimentalStatistic(Statistic)](#sentimental-statistic), PhysicsStatistic(Statistic), GroceriesStatistic(Statistic)...
+[`Statistic()`](https://github.com/DRincs-Productions/DS-toolkit/blob/6-statistic-class-improvement/game/tool/characters_statistics.rpy): Manages the statistics of the characters.
+`Statistic()` use the dictionary to store the values of the variables. I recommend changing the values with [set()](#set) and [improve()](#improvment) to avoid errors.
 
 Example:
 
 ```renpy
 default mcStatistic = Statistic()
 default friendStatistic = Statistic(
-    values= {
+    values={
         "strength"      :   7,
         "intelligence"  :   7,
         "agility"       :   7,
@@ -17,35 +16,40 @@ default friendStatistic = Statistic(
 )
 ```
 
-### Get
+The best solution is to [extend](https://www.geeksforgeeks.org/extend-class-method-in-python/) this class to implement some other class ex: [SentimentalStatistic(Statistic)](#sentimental-statistic), PhysicsStatistic(Statistic), GroceriesStatistic(Statistic)...
+
+## Get
 
 (**code-snippets**: `DR_StatisticGet`)
 
 ```renpy
-mc_strength = mcStatistic.get("strength")
+python:
+    mc_strength = mcStatistic.get("strength")
 ```
 
-### Set
+## Set
 
 (**code-snippets**: `DR_StatisticSet`)
 
 ```renpy
-mcStatistic.set("strength", 2)
-mcStatistic.set("strength", -1)
-mcStatistic.set("big", True)
+python:
+    mcStatistic.set("strength", 2)
+    mcStatistic.set("strength", -1)
+    mcStatistic.set("big", True)
 ```
 
-### Improvment
+## Improvment
 
 (**code-snippets**: `DR_StatisticImprovment`)
 
 ```renpy
-mcStatistic.improve("strength") # +1
-mcStatistic.improve("strength", 2)
-mcStatistic.improve("strength", -1)
+python:
+    mcStatistic.improve("strength") # +1
+    mcStatistic.improve("strength", 2)
+    mcStatistic.improve("strength", -1)
 ```
 
-### Compare
+## Compare
 
 (**code-snippets**: `DR_StatisticChallenge`)
 
