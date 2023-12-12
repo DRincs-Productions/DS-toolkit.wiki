@@ -16,7 +16,7 @@ use menu_userinfo_character_info(mcI)
 
 ## Character Statistic
 
-I have created a screen that allows you to display statistic about the character. The screen is called `menu_userinfo_character_statistic` and is located [here]()
+I have created a screen that allows you to display statistic about the character. The screen is called `menu_userinfo_character_statistic` and is located [here](https://github.com/DRincs-Productions/DS-toolkit/blob/main/game/ds_screens/screens_ds_component.rpy)
 
 ### How to use
 
