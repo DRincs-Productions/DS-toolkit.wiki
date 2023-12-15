@@ -2,7 +2,7 @@
 
 ## Implementation steps
 
-Important: Read all [Renpy Utility Lib Wiki](https://github.com/DRincs-Productions/renpy-utility-lib/wiki) before start. This is a dependency of NQTR Toolkit.
+Important: Read all [Renpy Utility Lib Wiki](https://github.com/DRincs-Productions/renpy-utility-lib/wiki) before start. This is a dependency of DS Toolkit.
 
 * To create characters: [Characters information management](Information) & [Relaction](Relaction)
 * [Characters statistics and ability](Statistic)
