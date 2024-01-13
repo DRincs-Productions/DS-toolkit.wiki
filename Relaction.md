@@ -19,7 +19,11 @@ mc "Hi my [relaction]"
 
 You must first create a dictionary with the names of the `relactions` (the names are important).
 
-The key is the name of the relationship that you use. The value is a string or a tuple of strings is used [When the player writes the name of the relationship into the input box](#set-relation-name-by-character). The first item's value is used for the Translation into the screen.
+the dictionary is formed like this:
+* key: a value of your choice for the sole purpose of identifying the type of relationship.
+* Value: that is, a string or string composed of the **name of the relationship** and **synonyms**. The addition of synonyms is fundamental because when the player enters a text to say what type of relationship he wants with the character the system will search the entire tuple to see if there is a match.
+
+**Remember**: the first value of the tuple will be the one that will be displayed, and the remaining ones will be used as synonyms
 
 For example:
 
