@@ -102,7 +102,6 @@ class SentimentalStatistic(Statistic):
         love: int = 0,
         corruption: int = 0,
         virgin: bool = True,
-        bisexual: bool = False,
         against=0,
         addiction=0,
         max_values: int = 100,
@@ -111,9 +110,6 @@ class SentimentalStatistic(Statistic):
         # Statistic init
         super().__init__(
             notify_increase_dict={
-                "energy": increase_energy_notify,
-                "willpower": increase_willpower_notify,
-                "inhibition": increase_inhibition_notify,
                 "addiction": increase_addiction_notify,
                 "lust": increase_lust_notify,
                 "friendship": increase_friendship_notify,
@@ -124,9 +120,6 @@ class SentimentalStatistic(Statistic):
                 "fear": increase_fear_notify,
             },
             notify_decrease_dict={
-                "energy": decrease_energy_notify,
-                "willpower": decrease_willpower_notify,
-                "inhibition": decrease_inhibition_notify,
                 "addiction": decrease_addiction_notify,
                 "lust": decrease_lust_notify,
                 "friendship": decrease_friendship_notify,
@@ -153,7 +146,6 @@ class SentimentalStatistic(Statistic):
         self.corruption = corruption
         # Emblems
         self.is_virgin = virgin
-        self.bisexual = bisexual
 
         self._default_show_notify = True
 
